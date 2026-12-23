@@ -2,7 +2,7 @@ version: "3.7"
 
 services:
   nginx:
-    image: ghcr.io/flagbit/shopware/6.4/nginx/production:0.1.1
+    image: ghcr.io/flagbit/shopware/6.6/nginx/production:0.1.0
     platform: linux/amd64
     depends_on:
       - php-fpm
